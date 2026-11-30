@@ -562,7 +562,17 @@
                 alert("Bạn đã hủy bỏ việc xóa "+  $("input#title").val())
             }
         })
+        let saveAlertTimeout;
+        function showSaveAlert(selector) {
+            clearTimeout(saveAlertTimeout);
+            $('#alert-success, #alert-failed').stop(true, true).hide();
+            $(selector).stop(true, true).fadeIn(150);
+            saveAlertTimeout = setTimeout(function() {
+                $(selector).fadeOut(300);
+            }, 5000);
+        }
         $('#update-ngay-lich').click(function(){
+            clearTimeout(saveAlertTimeout);
             $('#alert-success, #alert-failed').hide()
             let to_send = {}
             to_send._id = $("form input#_id").val()
@@ -595,19 +605,19 @@
                 data: JSON.stringify(to_send),
                 success: function(data) {
                     console.log("Cập nhật thành công "+ data._id )
-                    $(".alert").hide()
-                    $("#alert-success").show()
+                    showSaveAlert('#alert-success')
                 },
                 error: function() {
-                    $(".alert").hide()
-                    $("#alert-failed").show()
+                    showSaveAlert('#alert-failed')
                 }
             })
         })
         $("#alert-failed").click(function(){
+            clearTimeout(saveAlertTimeout)
             $(this).hide()
         })
         $("#alert-success").click(function(){
+            clearTimeout(saveAlertTimeout)
             $(this).hide()
         })
         $(".use-url").click(function(){
