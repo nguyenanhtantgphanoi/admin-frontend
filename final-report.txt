@@ -1,0 +1,65 @@
+﻿
+╔═══════════════════════════════════════════════════════════╗
+║           BÁO CÁO KẾT QUẢ BACKUP VÀ CLEANUP             ║
+╚═══════════════════════════════════════════════════════════╝
+
+📊 THỐNG KÊ CHUNG:
+   • Tổng số ngày lễ trong database: 629
+   • Số ngày lễ được backup: 545
+   • Số ngày lễ còn chứa "(Năm": 0
+
+🔧 CHI TIẾT BACKUP FIELDS:
+   • bd1_le_trich_tu_bk được tạo: 545 documents
+   • bd1_chan_trich_tu_bk được tạo: 545 documents
+
+✅ TRẠNG THÁI:
+   ✓ Tất cả "(Năm X)" đã được xóa thành công
+   ✓ Tất cả fields đã được trim
+   ✓ Tất cả backups đã được tạo
+
+📋 MẪU DỮ LIỆU ĐÃ CẬP NHẬT (10 mẫu đầu):
+
+   1. Thánh Ma-ri-a, Mẹ Thiên Chúa
+      [BACKUP] bd1_le_trich_tu_bk: " Ds 6, 22-27"
+      [HIỆN TẠI] bd1_le_trich_tu: "Ds 6, 22-27"
+
+   2. Thánh Phao-lô, Tông đồ trở lại
+      [BACKUP] bd1_le_trich_tu_bk: " Cv 22, 3-16"
+      [HIỆN TẠI] bd1_le_trich_tu: "Cv 22, 3-16"
+
+   3. Thánh Ti-mô-thê-ô và Thánh Ti-tô, Giám mục
+      [BACKUP] bd1_le_trich_tu_bk: " 2 Tm 1, 1-8"
+      [HIỆN TẠI] bd1_le_trich_tu: "2 Tm 1, 1-8"
+
+   4. Dâng Chúa trong đền thờ (Lễ Nến)
+      [BACKUP] bd1_le_trich_tu_bk: " Ml 3, 1-4"
+      [HIỆN TẠI] bd1_le_trich_tu: "Ml 3, 1-4"
+
+   5. Thánh Phao-lô Mi-ki và các bạn, Tử đạo tại Nhật Bản
+      [BACKUP] bd1_le_trich_tu_bk: " "
+      [HIỆN TẠI] bd1_le_trich_tu: ""
+
+   6. Lập tông tòa Thánh Phê-rô
+      [BACKUP] bd1_le_trich_tu_bk: " 1 Pr 5, 1-4"
+      [HIỆN TẠI] bd1_le_trich_tu: "1 Pr 5, 1-4"
+
+   7. Thánh Giuse, bạn trăm năm Đức Trinh Nữ Ma-ri-a
+      [BACKUP] bd1_le_trich_tu_bk: " 2 Sm 7, 4-5a. 12-14a. 16"
+      [HIỆN TẠI] bd1_le_trich_tu: "2 Sm 7, 4-5a. 12-14a. 16"
+
+   8. Lễ Truyền Tin
+      [BACKUP] bd1_le_trich_tu_bk: " Is 7, 10-14"
+      [HIỆN TẠI] bd1_le_trich_tu: "Is 7, 10-14"
+
+   9. Thánh Mác-cô, tác giả sách Tin Mừng
+      [BACKUP] bd1_le_trich_tu_bk: " 1 Pr 5, 5b-14"
+      [HIỆN TẠI] bd1_le_trich_tu: "1 Pr 5, 5b-14"
+
+   10. Thánh Giu-se Thợ
+      [BACKUP] bd1_le_trich_tu_bk: " St 1, 26 – 2, 3"
+      [HIỆN TẠI] bd1_le_trich_tu: "St 1, 26 – 2, 3"
+
+╔═══════════════════════════════════════════════════════════╗
+║                     ✅ HOÀN TẤT                            ║
+╚═══════════════════════════════════════════════════════════╝
+

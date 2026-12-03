@@ -729,11 +729,13 @@ module.exports = async function (fastify, opts) {
     // const tb_ngayle = this.mongo.db.collection('ngay-le')
     // if the id is an ObjectId format, you need to create a new ObjectId
     //const id = this.mongo.ObjectId(req.params.id)
-    const {_id, title, url, mua_phung_vu, bac_le, mau_ao_le, bd_1, bd_2, dap_ca, alleluia, tin_mung, cau_loi_chua, xu_chau_luot, luu_y, under_title, sunday_catechism} = request.body
+    const {_id, title, url, url_loi_chua, hien_loi_chua_trong_lcg, mua_phung_vu, bac_le, mau_ao_le, bd_1, bd_2, dap_ca, alleluia, tin_mung, cau_loi_chua, xu_chau_luot, luu_y, under_title, sunday_catechism} = request.body
     //console.log(`${_id}`)
     let update_data = {
       title: title,
       url: url,
+      url_loi_chua: url_loi_chua,
+      hien_loi_chua_trong_lcg: hien_loi_chua_trong_lcg,
       mua_phung_vu: mua_phung_vu,
       bac_le: bac_le,
       mau_ao_le: mau_ao_le,

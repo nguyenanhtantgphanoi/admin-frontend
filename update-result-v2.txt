@@ -1,0 +1,1721 @@
+﻿✓ Đã kết nối đến database
+
+📋 Tổng cộng 629 documents
+
+✅ Đã cập nhật 342 documents
+
+=== CHI TIẾT CÁC THAY ĐỔI ===
+
+1. Thánh Ma-ri-a, Mẹ Thiên Chúa
+   bd1_le_trich_tu:
+     Trước:  Ds 6, 22-27
+     Sau:   Ds 6, 22-27
+
+2. Thánh Phao-lô, Tông đồ trở lại
+   bd1_le_trich_tu:
+     Trước:  Cv 22, 3-16
+     Sau:   Cv 22, 3-16
+
+3. Thánh Ti-mô-thê-ô và Thánh Ti-tô, Giám mục
+   bd1_le_trich_tu:
+     Trước:  2 Tm 1, 1-8
+     Sau:   2 Tm 1, 1-8
+
+4. Dâng Chúa trong đền thờ (Lễ Nến)
+   bd1_le_trich_tu:
+     Trước:  Ml 3, 1-4
+     Sau:   Ml 3, 1-4
+
+5. Thánh Phao-lô Mi-ki và các bạn, Tử đạo tại Nhật Bản
+   bd1_le_trich_tu:
+     Trước:  
+     Sau:   
+
+6. Lập tông tòa Thánh Phê-rô
+   bd1_le_trich_tu:
+     Trước:  1 Pr 5, 1-4
+     Sau:   1 Pr 5, 1-4
+
+7. Thánh Giuse, bạn trăm năm Đức Trinh Nữ Ma-ri-a
+   bd1_le_trich_tu:
+     Trước:  2 Sm 7, 4-5a. 12-14a. 16
+     Sau:   2 Sm 7, 4-5a. 12-14a. 16
+
+8. Lễ Truyền Tin
+   bd1_le_trich_tu:
+     Trước:  Is 7, 10-14
+     Sau:   Is 7, 10-14
+
+9. Thánh Mác-cô, tác giả sách Tin Mừng
+   bd1_le_trich_tu:
+     Trước:  1 Pr 5, 5b-14
+     Sau:   1 Pr 5, 5b-14
+
+10. Thánh Giu-se Thợ
+   bd1_le_trich_tu:
+     Trước:  St 1, 26 – 2, 3
+     Sau:   St 1, 26 – 2, 3
+
+11. Thánh Phi-lip-phê và Gia-cô-bê, Tông đồ
+   bd1_le_trich_tu:
+     Trước:  1 Cr 15, 1-8
+     Sau:   1 Cr 15, 1-8
+
+12. Thánh Mát-thi-a, Tông đồ
+   bd1_le_trich_tu:
+     Trước:  Cv 1, 15-17. 20-26
+     Sau:   Cv 1, 15-17. 20-26
+
+13. Đức Ma-ri-a thăm viếng bà Ê-li-sa-bét
+   bd1_le_trich_tu:
+     Trước:  Xp 3, 14-18a
+     Sau:   Xp 3, 14-18a
+
+14. Thánh Ba-na-ba, tông đồ
+   bd1_le_trich_tu:
+     Trước:  Cv 11, 21b-26; 13, 1-3
+     Sau:   Cv 11, 21b-26; 13, 1-3
+
+15. Lễ vọng sinh nhật Thánh Gio-an Bao-ti-xi-ta
+   bd1_le_trich_tu:
+     Trước:  Gr 1, 4-10
+     Sau:   Gr 1, 4-10
+
+16. Thánh Phê-rô và Phao-lô, tông đồ
+   bd1_le_trich_tu:
+     Trước:  Cv 12, 1-11
+     Sau:   Cv 12, 1-11
+
+17. Thánh Tô-ma, tông đồ
+   bd1_le_trich_tu:
+     Trước:  Ep 2, 19-22
+     Sau:   Ep 2, 19-22
+
+18. Thánh nữ Ma-ri-a Ma-đa-lê-na
+   bd1_le_trich_tu:
+     Trước:  Dc 3, 1-4a
+     Sau:   Dc 3, 1-4a
+
+19. Thánh Gia-cô-bê, tông đồ
+   bd1_le_trich_tu:
+     Trước:  2 Cr 4, 7-15
+     Sau:   2 Cr 4, 7-15
+
+20. Thánh Gio-a-kim và thánh An-na, song thân Đức Ma-ri-a
+   bd1_le_trich_tu:
+     Trước:  Hc 44, 1. 10-15
+     Sau:   Hc 44, 1. 10-15
+
+21. Thánh nữ Mát-ta, Ma-ri-a và La-da-rô
+   bd1_le_trich_tu:
+     Trước:  1 Ga 4, 7-16
+     Sau:   1 Ga 4, 7-16
+
+22. Thánh Lô-ren-xô – Phó tế, Tử đạo
+   bd1_le_trich_tu:
+     Trước:  2 Cr 9, 6-10
+     Sau:   2 Cr 9, 6-10
+
+23. Lễ Đức Mẹ linh hồn và xác lên trời
+   bd1_le_trich_tu:
+     Trước:  Kh 11, 19a; 12, 1-6a, 10ab
+     Sau:   Kh 11, 19a; 12, 1-6a, 10ab
+
+24. Thánh Ba-tô-lô-mê-ô, tông đồ
+   bd1_le_trich_tu:
+     Trước:  Kh 21, 9b-14
+     Sau:   Kh 21, 9b-14
+
+25. Thánh Gio-an Bao-ti-xi-ta bị trảm quyết
+   bd1_le_trich_tu:
+     Trước:  Gr 1, 17-19
+     Sau:   Gr 1, 17-19
+
+26. Lễ sinh nhật Đức Trinh Nữ Ma-ri-a
+   bd1_le_trich_tu:
+     Trước:  Mk 5, 2-5a
+     Sau:   Mk 5, 2-5a
+
+27. Lễ Suy tôn Thánh giá
+   bd1_le_trich_tu:
+     Trước:  Ds 21, 4-9
+     Sau:   Ds 21, 4-9
+
+28. Lễ Đức Mẹ Sầu Bi
+   bd1_le_trich_tu:
+     Trước:  Dt 5, 7-9
+     Sau:   Dt 5, 7-9
+
+29. Thánh Mát-thêu, tông đồ
+   bd1_le_trich_tu:
+     Trước:  Ep 4, 1-7. 11-13 
+     Sau:   Ep 4, 1-7. 11-13
+
+30. Các Tổng lãnh thiên thần Mi-ca-en, Gap-ri-en và Ra-pha-en
+   bd1_le_trich_tu:
+     Trước:  Ðn 7, 9-10. 13-14
+     Sau:   Ðn 7, 9-10. 13-14
+
+31. Thánh Tê-rê-sa Hài Đồng Giê-su, Trinh nữ, Tiến sĩ Hội Thánh
+   bd1_le_trich_tu:
+     Trước:  Is 66, 10-14c
+     Sau:   Is 66, 10-14c
+
+32. Các Thiên thần hộ thủ
+   bd1_le_trich_tu:
+     Trước:  Xh 23, 20-23a
+     Sau:   Xh 23, 20-23a
+
+33. Lễ Đức Mẹ Mân Côi
+   bd1_le_trich_tu:
+     Trước:  St 3, 9-15. 20
+     Sau:   St 3, 9-15. 20
+
+34. Thánh I-nha-xi-ô thành An-ti-ô-ki-a, Giám mục, tử đạo
+   bd1_le_trich_tu:
+     Trước:  Pl 3, 17 – 4, 1
+     Sau:   Pl 3, 17 – 4, 1
+
+35. Thánh Luca, Tác giả sách Tin Mừng
+   bd1_le_trich_tu:
+     Trước:  2 Tm 4, 9-17a
+     Sau:   2 Tm 4, 9-17a
+
+36. Thánh Si-mon và Thánh Giu-đa, tông đồ
+   bd1_le_trich_tu:
+     Trước:  Ep 2, 19-22
+     Sau:   Ep 2, 19-22
+
+37. Lễ Các Thánh Nam Nữ
+   bd1_le_trich_tu:
+     Trước:  Kh 7, 2-4, 9-14
+     Sau:   Kh 7, 2-4, 9-14
+
+38. Cầu cho các tín hữu đã qua đời
+   bd1_le_trich_tu:
+     Trước:  Rm 6, 3-9
+     Sau:   Rm 6, 3-9
+
+39. Cung hiến đền thờ La-tê-ra-nô
+   bd1_le_trich_tu:
+     Trước:  Ed 47, 1-2. 8-9. 12
+     Sau:   Ed 47, 1-2. 8-9. 12
+
+40. Đức Trinh nữ Ma-ri-a dâng mình trong đền thờ
+   bd1_le_trich_tu:
+     Trước:  Dcr 2, 14-17
+     Sau:   Dcr 2, 14-17
+
+41. Thánh An-rê, tông đồ
+   bd1_le_trich_tu:
+     Trước:  Rm 10, 9-18
+     Sau:   Rm 10, 9-18
+
+42. Đức Trinh Nữ Ma-ri-a Vô Nhiễm Nguyên Tội
+   bd1_le_trich_tu:
+     Trước:  St 3, 9-15. 20
+     Sau:   St 3, 9-15. 20
+
+43. Thánh Tê-pha-nô, Phó tế, tử đạo tiên khởi
+   bd1_le_trich_tu:
+     Trước:  Cv 6, 8-10; 7,54-59
+     Sau:   Cv 6, 8-10; 7,54-59
+
+44. Thánh Gio-an, tông đồ, tác giả sách Tin Mừng
+   bd1_le_trich_tu:
+     Trước:  1 Ga 1, 1-4
+     Sau:   1 Ga 1, 1-4
+
+45. Ngày 28/12: Các thánh anh hài tử đạo
+   bd1_le_trich_tu:
+     Trước:  1 Ga 1, 5 – 2,2
+     Sau:   1 Ga 1, 5 – 2,2
+
+46. Chúa Nhật I Mùa Vọng – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 2, 1-5
+     Sau:   Is 2, 1-5
+
+47. Chúa Nhật I Mùa Vọng – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 63, 16b-17; 64, 1. 3b-8
+     Sau:   Is 63, 16b-17; 64, 1. 3b-8
+
+48. Chúa Nhật I Mùa Vọng – Năm C
+   bd1_le_trich_tu:
+     Trước:  Gr 33, 14-16
+     Sau:   Gr 33, 14-16
+
+49. Thứ Hai tuần I mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 4, 2-6
+     Sau:   Is 4, 2-6
+
+50. Thứ Ba tuần I mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 11, 1-10
+     Sau:   Is 11, 1-10
+
+51. Thứ Tư tuần I mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 25, 6-10a
+     Sau:   Is 25, 6-10a
+
+52. Thứ Năm tuần I mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 26, 1-6
+     Sau:   Is 26, 1-6
+
+53. Thứ Sáu tuần I mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 29, 17-24
+     Sau:   Is 29, 17-24
+
+54. Thứ Bảy tuần I mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 30, 19-21. 23-26
+     Sau:   Is 30, 19-21. 23-26
+
+55. Chúa Nhật II Mùa Vọng – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 11, 1-10
+     Sau:   Is 11, 1-10
+
+56. Chúa Nhật II Mùa Vọng – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 40, 1-5. 9-11
+     Sau:   Is 40, 1-5. 9-11
+
+57. Chúa Nhật II Mùa Vọng – Năm C
+   bd1_le_trich_tu:
+     Trước:  Br 5, 1-9
+     Sau:   Br 5, 1-9
+
+58. Thứ Hai tuần II mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 35, 1-10
+     Sau:   Is 35, 1-10
+
+59. Thứ Ba tuần II mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 40, 1-11
+     Sau:   Is 40, 1-11
+
+60. Thứ Tư tuần II mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 40, 25-31
+     Sau:   Is 40, 25-31
+
+61. Thứ Năm tuần II mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 41, 13-20
+     Sau:   Is 41, 13-20
+
+62. Thứ Sáu tuần II mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 48, 17-19
+     Sau:   Is 48, 17-19
+
+63. Thứ Bảy tuần II mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Hc 48, 1-4. 9-11
+     Sau:   Hc 48, 1-4. 9-11
+
+64. Chúa Nhật III Mùa Vọng – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 35, 1-6a. 10
+     Sau:   Is 35, 1-6a. 10
+
+65. Chúa Nhật III Mùa Vọng – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 61, 1-2a. 10-11
+     Sau:   Is 61, 1-2a. 10-11
+
+66. Chúa Nhật III Mùa Vọng – Năm C
+   bd1_le_trich_tu:
+     Trước:  Xp 3, 14-18a
+     Sau:   Xp 3, 14-18a
+
+67. Thứ Hai tuần III mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Ds 24, 2-7. 15-17a
+     Sau:   Ds 24, 2-7. 15-17a
+
+68. Thứ Ba tuần III mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Xp 3, 1-2. 9-13
+     Sau:   Xp 3, 1-2. 9-13
+
+69. Thứ Tư tuần III mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 45, 6b-8. 18. 21b-26
+     Sau:   Is 45, 6b-8. 18. 21b-26
+
+70. Thứ Năm tuần III mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 54, 1-10
+     Sau:   Is 54, 1-10
+
+71. Thứ Sáu tuần III mùa Vọng
+   bd1_le_trich_tu:
+     Trước:  Is 56,1-3a,6-8
+     Sau:   Is 56,1-3a,6-8
+
+72. Chúa Nhật IV Mùa Vọng – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 7, 10-14
+     Sau:   Is 7, 10-14
+
+73. Chúa Nhật IV Mùa Vọng – Năm B
+   bd1_le_trich_tu:
+     Trước:  2 Sm 7, 1-5. 8b-12. 14a. 16
+     Sau:   2 Sm 7, 1-5. 8b-12. 14a. 16
+
+74. Chúa Nhật IV Mùa Vọng – Năm C
+   bd1_le_trich_tu:
+     Trước:  Mk 5, 2-5a
+     Sau:   Mk 5, 2-5a
+
+75. Mùa Vọng – Ngày 17/12
+   bd1_le_trich_tu:
+     Trước:  St 49, 2. 8-10
+     Sau:   St 49, 2. 8-10
+
+76. Mùa Vọng – Ngày 18/12
+   bd1_le_trich_tu:
+     Trước:  Gr 23, 5-8
+     Sau:   Gr 23, 5-8
+
+77. Mùa Vọng – Ngày 19/12
+   bd1_le_trich_tu:
+     Trước:  Judic 13, 2-7, 24-25a
+     Sau:   Judic 13, 2-7, 24-25a
+
+78. Mùa Vọng – Ngày 20/12
+   bd1_le_trich_tu:
+     Trước:  Is 7, 10-14
+     Sau:   Is 7, 10-14
+
+79. Mùa Vọng – Ngày 21/12
+   bd1_le_trich_tu:
+     Trước:  Dc 2, 8-14
+     Sau:   Dc 2, 8-14
+
+80. Mùa Vọng – Ngày 22/12
+   bd1_le_trich_tu:
+     Trước:  1 Sm 1, 24-28
+     Sau:   1 Sm 1, 24-28
+
+81. Mùa Vọng – Ngày 23/12
+   bd1_le_trich_tu:
+     Trước:  (Ml 3,1-4.23-24)
+     Sau:   (Ml 3,1-4.23-24)
+
+82. Lễ vọng Giáng Sinh – Lễ chiều 24/12
+   bd1_le_trich_tu:
+     Trước:  Is 62, 1-5
+     Sau:   Is 62, 1-5
+
+83. Lễ Giáng Sinh – Thánh lễ ban đêm
+   bd1_le_trich_tu:
+     Trước:  Is 9, 2-4. 6-7 (Hr 1-3. 5-6)
+     Sau:   Is 9, 2-4. 6-7 (Hr 1-3. 5-6)
+
+84. Đại Lễ Giáng Sinh – Lễ rạng đông
+   bd1_le_trich_tu:
+     Trước:  Is 62, 11-12
+     Sau:   Is 62, 11-12
+
+85. Đại Lễ Giáng Sinh – Lễ ngày
+   bd1_le_trich_tu:
+     Trước:  Is 52, 7-10
+     Sau:   Is 52, 7-10
+
+86. Chúa Nhật Lễ Thánh Gia – Năm A
+   bd1_le_trich_tu:
+     Trước:  Hc 3, 3-7. 14-17a
+     Sau:   Hc 3, 3-7. 14-17a
+
+87. Chúa Nhật Lễ Thánh Gia – Năm C
+   bd1_le_trich_tu:
+     Trước:  Hc 3, 3-7. 14-17a
+     Sau:   Hc 3, 3-7. 14-17a
+
+88. Ngày 26/12: Thánh Tê-pha-nô – Phó tế, tử đạo
+   bd1_le_trich_tu:
+     Trước:  Cv 6, 8-10; 7,54-59
+     Sau:   Cv 6, 8-10; 7,54-59
+
+89. Ngày 29/12: Tuần bát nhật Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 2, 3-11
+     Sau:   1 Ga 2, 3-11
+
+90. Ngày 30/12: Tuần bát nhật Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 2, 12-17
+     Sau:   1 Ga 2, 12-17
+
+91. Ngày 31/12: Tuần bát nhật Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 2, 18-21
+     Sau:   1 Ga 2, 18-21
+
+92. Ngày 01/01: Thánh Ma-ri-a Mẹ Thiên Chúa, lễ trọng
+   bd1_le_trich_tu:
+     Trước:  Ds 6, 22-27
+     Sau:   Ds 6, 22-27
+
+93. Chúa Nhật II sau lễ Giáng Sinh
+   bd1_le_trich_tu:
+     Trước:  Hc 24,1-4.12-16 (Gr 1-2,8-12)
+     Sau:   Hc 24,1-4.12-16 (Gr 1-2,8-12)
+
+94. Ngày 02/01: Mùa Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1Ga 2, 22-28
+     Sau:   1Ga 2, 22-28
+
+95. Ngày 03/01: Mùa Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 2,29-3,6
+     Sau:   1 Ga 2,29-3,6
+
+96. Ngày 4/01: Mùa Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 3, 7-10
+     Sau:   1 Ga 3, 7-10
+
+97. Ngày 5/01: Mùa Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 3, 11-21
+     Sau:   1 Ga 3, 11-21
+
+98. Ngày 6/01: Mùa Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 5,5-6.8-13
+     Sau:   1 Ga 5,5-6.8-13
+
+99. Ngày 7/01: Mùa Giáng sinh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 3, 22 – 4, 6
+     Sau:   1 Ga 3, 22 – 4, 6
+
+100. Lễ Hiển Linh
+   bd1_le_trich_tu:
+     Trước:  Is 60, 1-6
+     Sau:   Is 60, 1-6
+
+101. Thứ Hai sau lễ Hiển Linh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 3, 22 – 4, 6
+     Sau:   1 Ga 3, 22 – 4, 6
+
+102. Thứ Ba sau lễ Hiển Linh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 4, 7-10
+     Sau:   1 Ga 4, 7-10
+
+103. Thứ Tư sau lễ Hiển Linh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 4, 11-18
+     Sau:   1 Ga 4, 11-18
+
+104. Thứ Năm sau lễ Hiển Linh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 4, 19 – 5, 4
+     Sau:   1 Ga 4, 19 – 5, 4
+
+105. Thứ Sáu sau lễ Hiển Linh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 5, 5-6. 8-13 (Hl 5-13)
+     Sau:   1 Ga 5, 5-6. 8-13 (Hl 5-13)
+
+106. Thứ Bảy sau lễ Hiển Linh
+   bd1_le_trich_tu:
+     Trước:  1 Ga 5, 14-21
+     Sau:   1 Ga 5, 14-21
+
+107. Thứ Tư lễ tro
+   bd1_le_trich_tu:
+     Trước:  Ge 2, 12-18
+     Sau:   Ge 2, 12-18
+
+108. Thứ Năm sau Lễ tro
+   bd1_le_trich_tu:
+     Trước:  Ðnl 30, 15-20
+     Sau:   Ðnl 30, 15-20
+
+109. Thứ Sáu sau Lễ tro
+   bd1_le_trich_tu:
+     Trước:  Is 58, 1-9a
+     Sau:   Is 58, 1-9a
+
+110. Thứ Bảy sau Lễ tro
+   bd1_le_trich_tu:
+     Trước:  Is 58, 9b-14
+     Sau:   Is 58, 9b-14
+
+111. Chúa Nhật I Mùa Chay – Năm A
+   bd1_le_trich_tu:
+     Trước:  St 2, 7-9; 3, 1-7
+     Sau:   St 2, 7-9; 3, 1-7
+
+112. Chúa Nhật I Mùa Chay – Năm B
+   bd1_le_trich_tu:
+     Trước:  St 9, 8-15
+     Sau:   St 9, 8-15
+
+113. Chúa Nhật I Mùa Chay – Năm C
+   bd1_le_trich_tu:
+     Trước:  Ðnl 26, 4-10
+     Sau:   Ðnl 26, 4-10
+
+114. Thứ Hai tuần I mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Lv 19, 1-2. 11-18
+     Sau:   Lv 19, 1-2. 11-18
+
+115. Thứ Ba tuần I mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Is 55, 10-11
+     Sau:   Is 55, 10-11
+
+116. Thứ Tư tuần I mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Gn 3, 1-10
+     Sau:   Gn 3, 1-10
+
+117. Thứ Năm tuần I mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Est 14, 1. 3-5. 12-14
+     Sau:   Est 14, 1. 3-5. 12-14
+
+118. Thứ Sáu tuần I mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ed 18, 21-28
+     Sau:   Ed 18, 21-28
+
+119. Thứ Bảy tuần I mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ðnl 26, 16-19
+     Sau:   Ðnl 26, 16-19
+
+120. Chúa Nhật II Mùa Chay – Năm A
+   bd1_le_trich_tu:
+     Trước:  St 12, 1-4a
+     Sau:   St 12, 1-4a
+
+121. Chúa Nhật II Mùa Chay – Năm B
+   bd1_le_trich_tu:
+     Trước:  St 22, 1-2. 9a. 10-13. 15-18
+     Sau:   St 22, 1-2. 9a. 10-13. 15-18
+
+122. Chúa Nhật II Mùa Chay – Năm C
+   bd1_le_trich_tu:
+     Trước:  St 15, 5-12. 17-18
+     Sau:   St 15, 5-12. 17-18
+
+123. Thứ Hai tuần II mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ðn 9, 4b-10
+     Sau:   Ðn 9, 4b-10
+
+124. Thứ Ba tuần II mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Is 1, 10. 16-20
+     Sau:   Is 1, 10. 16-20
+
+125. Thứ Tư tuần II mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Gr 18, 18-20
+     Sau:   Gr 18, 18-20
+
+126. Thứ Năm tuần II mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Gr 17, 5-10
+     Sau:   Gr 17, 5-10
+
+127. Thứ Sáu tuần II mùa Chay
+   bd1_le_trich_tu:
+     Trước:  St 37, 3-4. 12-13a. 17b-28
+     Sau:   St 37, 3-4. 12-13a. 17b-28
+
+128. Thứ Bảy tuần II mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Mk 7, 14-15. 18-20
+     Sau:   Mk 7, 14-15. 18-20
+
+129. Chúa Nhật III Mùa Chay – Năm A
+   bd1_le_trich_tu:
+     Trước:  Xh 17, 3-7
+     Sau:   Xh 17, 3-7
+
+130. Chúa Nhật III Mùa Chay – Năm B
+   bd1_le_trich_tu:
+     Trước:  Xh 20, 1-17
+     Sau:   Xh 20, 1-17
+
+131. Chúa Nhật III Mùa Chay – Năm C
+   bd1_le_trich_tu:
+     Trước:  Xh 3, 1-8a. 13-15
+     Sau:   Xh 3, 1-8a. 13-15
+
+132. Thứ Hai tuần III mùa Chay
+   bd1_le_trich_tu:
+     Trước:  2 V 5, 1-15a
+     Sau:   2 V 5, 1-15a
+
+133. Thứ Ba tuần III mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ðn 3, 25. 34-43
+     Sau:   Ðn 3, 25. 34-43
+
+134. Thứ Tư tuần III mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ðnl 4, 1. 5-9
+     Sau:   Ðnl 4, 1. 5-9
+
+135. Thứ Năm tuần III mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Gr 7, 23-28
+     Sau:   Gr 7, 23-28
+
+136. Thứ Sáu tuần III mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Hs 14, 2-10
+     Sau:   Hs 14, 2-10
+
+137. Thứ Bảy tuần III mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Hs 6, 1b-6
+     Sau:   Hs 6, 1b-6
+
+138. Chúa Nhật IV Mùa Chay – Năm A
+   bd1_le_trich_tu:
+     Trước:  Sm 16, 1b. 6-7. 10-13a
+     Sau:   Sm 16, 1b. 6-7. 10-13a
+
+139. Chúa Nhật IV Mùa Chay – Năm B
+   bd1_le_trich_tu:
+     Trước:  2 Sb 36, 14-16. 19-23
+     Sau:   2 Sb 36, 14-16. 19-23
+
+140. Chúa Nhật IV Mùa Chay – Năm C
+   bd1_le_trich_tu:
+     Trước:  Gs 5, 9a. 10-12
+     Sau:   Gs 5, 9a. 10-12
+
+141. Thứ Hai tuần IV mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Is 65, 17-21
+     Sau:   Is 65, 17-21
+
+142. Thứ Ba tuần IV mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ed 47, 1-9. 12
+     Sau:   Ed 47, 1-9. 12
+
+143. Thứ Tư tuần IV mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Is 49, 8-15
+     Sau:   Is 49, 8-15
+
+144. Thứ Năm tuần IV mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Xh 32, 7-14
+     Sau:   Xh 32, 7-14
+
+145. Thứ Sáu tuần IV mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Kn 2, 1a. 12-22
+     Sau:   Kn 2, 1a. 12-22
+
+146. Thứ Bảy tuần IV mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Gr 11, 18-20
+     Sau:   Gr 11, 18-20
+
+147. Chúa Nhật V Mùa Chay – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ed 37, 12-14
+     Sau:   Ed 37, 12-14
+
+148. Chúa Nhật V Mùa Chay – Năm B
+   bd1_le_trich_tu:
+     Trước:  Gr 31, 31-34
+     Sau:   Gr 31, 31-34
+
+149. Chúa Nhật V Mùa Chay – Năm C
+   bd1_le_trich_tu:
+     Trước:  Is 43, 16-21
+     Sau:   Is 43, 16-21
+
+150. Thứ Hai tuần V mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ðn 13, 1-9. 15-17. 19-30. 33-62 (Bài dài)
+     Sau:   Ðn 13, 1-9. 15-17. 19-30. 33-62 (Bài dài)
+
+151. Thứ Ba tuần V mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ds 21, 4-9
+     Sau:   Ds 21, 4-9
+
+152. Thứ Tư tuần V mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ðn 3, 14-20. 91-92. 95
+     Sau:   Ðn 3, 14-20. 91-92. 95
+
+153. Thứ Năm tuần V mùa Chay
+   bd1_le_trich_tu:
+     Trước:  St 17, 3-9
+     Sau:   St 17, 3-9
+
+154. Thứ Sáu tuần V mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Gr 20, 10-13
+     Sau:   Gr 20, 10-13
+
+155. Thứ Bảy tuần V mùa Chay
+   bd1_le_trich_tu:
+     Trước:  Ed 37, 21-28
+     Sau:   Ed 37, 21-28
+
+156. Chúa nhật lễ Lá – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 50, 4-7
+     Sau:   Is 50, 4-7
+
+157. Chúa nhật lễ Lá – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 50, 4-7
+     Sau:   Is 50, 4-7
+
+158. Chúa nhật lễ Lá – Năm C
+   bd1_le_trich_tu:
+     Trước:  Is 50, 4-7
+     Sau:   Is 50, 4-7
+
+159. Thứ Hai tuần thánh
+   bd1_le_trich_tu:
+     Trước:  Is 42, 1-7
+     Sau:   Is 42, 1-7
+
+160. Thứ Ba tuần thánh
+   bd1_le_trich_tu:
+     Trước:  Is 49, 1-6
+     Sau:   Is 49, 1-6
+
+161. Thứ Tư tuần thánh
+   bd1_le_trich_tu:
+     Trước:  Is 50, 4-9a
+     Sau:   Is 50, 4-9a
+
+162. Thứ Năm tuần thánh
+   bd1_le_trich_tu:
+     Trước:  Xh 12, 1-8. 11-14
+     Sau:   Xh 12, 1-8. 11-14
+
+163. Thứ Sáu tuần thánh
+   bd1_le_trich_tu:
+     Trước:  Is 52, 13-53, 12
+     Sau:   Is 52, 13-53, 12
+
+164. Thứ Bảy tuần thánh
+   bd1_le_trich_tu:
+     Trước:  St 1, 1 – 2, 2 {hoặc 1, 1. 26-31a}
+     Sau:   St 1, 1 – 2, 2 {hoặc 1, 1. 26-31a}
+
+165. Chúa Nhật Phục Sinh – Năm A
+   bd1_le_trich_tu:
+     Trước:  Cv 10, 34a. 37-43
+     Sau:   Cv 10, 34a. 37-43
+
+166. Chúa Nhật Phục Sinh – Năm B
+   bd1_le_trich_tu:
+     Trước:  Cv 10, 34a. 37-43
+     Sau:   Cv 10, 34a. 37-43
+
+167. Chúa Nhật Phục Sinh – Năm C
+   bd1_le_trich_tu:
+     Trước:  Cv 10, 34a. 37-43
+     Sau:   Cv 10, 34a. 37-43
+
+168. Thứ Hai tuần Bát nhật Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 2, 14. 22-32
+     Sau:   Cv 2, 14. 22-32
+
+169. Thứ Ba tuần Bát Nhật Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 2, 36-41
+     Sau:   Cv 2, 36-41
+
+170. Thứ Tư tuần Bát Nhật Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 3, 1-10
+     Sau:   Cv 3, 1-10
+
+171. Thứ Năm tuần Bát Nhật Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 3, 11-26
+     Sau:   Cv 3, 11-26
+
+172. Thứ Sáu tuần Bát Nhật Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 4, 1-12
+     Sau:   Cv 4, 1-12
+
+173. Thứ Bảy tuần Bát Nhật Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 4, 13-21
+     Sau:   Cv 4, 13-21
+
+174. Chúa Nhật II PS – Năm A – Lòng Thương Xót Chúa
+   bd1_le_trich_tu:
+     Trước:  Cv 2, 42-47
+     Sau:   Cv 2, 42-47
+
+175. Chúa Nhật II PS – Năm B – Lòng Thương Xót 
+   bd1_le_trich_tu:
+     Trước:  Cv 4, 32-35
+     Sau:   Cv 4, 32-35
+
+176. Chúa Nhật II PS – Năm C – Lòng Thương Xót
+   bd1_le_trich_tu:
+     Trước:  Cv 5, 12-16
+     Sau:   Cv 5, 12-16
+
+177. Thứ Hai sau Chúa Nhật II Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 4, 23-31
+     Sau:   Cv 4, 23-31
+
+178. Thứ Ba sau Chúa Nhật II Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 4, 32-37
+     Sau:   Cv 4, 32-37
+
+179. Thứ Tư sau Chúa Nhật II Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 5, 17-26
+     Sau:   Cv 5, 17-26
+
+180. Thứ Năm sau Chúa Nhật II Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 5, 27-33
+     Sau:   Cv 5, 27-33
+
+181. Thứ Sáu sau Chúa Nhật II Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 5, 34-42
+     Sau:   Cv 5, 34-42
+
+182. Thứ Bảy sau Chúa Nhật II Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 6, 1-7
+     Sau:   Cv 6, 1-7
+
+183. Chúa Nhật III Phục Sinh – Năm A
+   bd1_le_trich_tu:
+     Trước:  Cv 2, 14. 22-28
+     Sau:   Cv 2, 14. 22-28
+
+184. Chúa Nhật III Phục Sinh – Năm B
+   bd1_le_trich_tu:
+     Trước:  Cv 3, 13-15. 17-19
+     Sau:   Cv 3, 13-15. 17-19
+
+185. Chúa Nhật III Phục Sinh – Năm C
+   bd1_le_trich_tu:
+     Trước:  Cv 5, 27b-32. 40b-41
+     Sau:   Cv 5, 27b-32. 40b-41
+
+186. Thứ Hai sau Chúa nhật III Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 6, 8-15
+     Sau:   Cv 6, 8-15
+
+187. Thứ Ba sau Chúa Nhật III Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 7, 51-59
+     Sau:   Cv 7, 51-59
+
+188. Thứ Tư sau Chúa Nhật III Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 8, 1-8
+     Sau:   Cv 8, 1-8
+
+189. Thứ Năm sau Chúa Nhật III Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 8, 26-40
+     Sau:   Cv 8, 26-40
+
+190. Thứ Sáu sau Chúa Nhật III Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 9, 1-20
+     Sau:   Cv 9, 1-20
+
+191. Thứ Bảy sau Chúa Nhật III Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 9, 31-42
+     Sau:   Cv 9, 31-42
+
+192. Chúa Nhật IV Phục Sinh Năm A – Chúa Chiên Lành
+   bd1_le_trich_tu:
+     Trước:  Cv 2, 14a. 36-41
+     Sau:   Cv 2, 14a. 36-41
+
+193. Chúa Nhật IV Phục Sinh Năm B – Chúa Chiên Lành
+   bd1_le_trich_tu:
+     Trước:  Cv 4, 8-12
+     Sau:   Cv 4, 8-12
+
+194. Chúa Nhật IV Phục Sinh Năm C – Chúa Chiên Lành
+   bd1_le_trich_tu:
+     Trước:  Cv 13, 14. 43-52
+     Sau:   Cv 13, 14. 43-52
+
+195. Thứ Hai sau Chúa Nhật IV Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 11, 1-18
+     Sau:   Cv 11, 1-18
+
+196. Thứ Ba sau Chúa Nhật IV Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 11, 19-26
+     Sau:   Cv 11, 19-26
+
+197. Thứ Tư sau Chúa Nhật IV Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 12, 24 – 13, 5a
+     Sau:   Cv 12, 24 – 13, 5a
+
+198. Thứ Năm sau Chúa Nhật IV Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 13, 13-25
+     Sau:   Cv 13, 13-25
+
+199. Thứ Sáu sau Chúa nhật IV Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 13, 26-33
+     Sau:   Cv 13, 26-33
+
+200. Thứ Bảy sau Chúa Nhật IV Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 13, 44-52
+     Sau:   Cv 13, 44-52
+
+201. Chúa Nhật V Phục Sinh – Năm A
+   bd1_le_trich_tu:
+     Trước:  Cv 6, 1-7
+     Sau:   Cv 6, 1-7
+
+202. Chúa Nhật V Phục Sinh – Năm B
+   bd1_le_trich_tu:
+     Trước:  Cv 9, 26-31
+     Sau:   Cv 9, 26-31
+
+203. Chúa Nhật V Phục Sinh – Năm C
+   bd1_le_trich_tu:
+     Trước:  Cv 14, 20b-26
+     Sau:   Cv 14, 20b-26
+
+204. Thứ Hai sau Chúa Nhật V Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 14, 5-17
+     Sau:   Cv 14, 5-17
+
+205. Thứ Tư sau Chúa Nhật V Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 15, 1-6
+     Sau:   Cv 15, 1-6
+
+206. Thứ Năm sau Chúa Nhật V Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 15, 7-21
+     Sau:   Cv 15, 7-21
+
+207. Thứ Sáu sau Chúa Nhật V Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 15, 22-31
+     Sau:   Cv 15, 22-31
+
+208. Thứ Bảy sau Chúa Nhật V Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 16, 1-10
+     Sau:   Cv 16, 1-10
+
+209. Chúa Nhật VI Phục Sinh – Năm A
+   bd1_le_trich_tu:
+     Trước:  Cv 8, 5-8. 14-17
+     Sau:   Cv 8, 5-8. 14-17
+
+210. Chúa Nhật VI Phục Sinh – Năm B
+   bd1_le_trich_tu:
+     Trước:  Cv 10, 25-26. 34-35. 44-48
+     Sau:   Cv 10, 25-26. 34-35. 44-48
+
+211. Chúa Nhật VI Phục Sinh – Năm C
+   bd1_le_trich_tu:
+     Trước:  Cv 15, 1-2. 22-29
+     Sau:   Cv 15, 1-2. 22-29
+
+212. Thứ Hai sau Chúa Nhật VI Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 16, 11-15
+     Sau:   Cv 16, 11-15
+
+213. Thứ Ba sau Chúa Nhật VI Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 16, 22-34
+     Sau:   Cv 16, 22-34
+
+214. Thứ Tư sau Chúa Nhật VI Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 17, 15. 22 – 18,1
+     Sau:   Cv 17, 15. 22 – 18,1
+
+215. Thứ Năm sau Chúa Nhật VI Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 18, 1-8
+     Sau:   Cv 18, 1-8
+
+216. Thứ Sáu sau Chúa Nhật VI Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 18, 9-18
+     Sau:   Cv 18, 9-18
+
+217. Thứ Bảy sau Chúa Nhật VI Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 18, 23-28
+     Sau:   Cv 18, 23-28
+
+218. Lễ Chúa Thăng Thiên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Cv 1, 1-11
+     Sau:   Cv 1, 1-11
+
+219. Lễ Chúa Thăng Thiên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Cv 1, 1-11
+     Sau:   Cv 1, 1-11
+
+220. Lễ Chúa Thăng Thiên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Cv 1, 1-11
+     Sau:   Cv 1, 1-11
+
+221. Chúa nhật VII Phục Sinh – Năm A
+   bd1_le_trich_tu:
+     Trước:  Cv 1, 12-14
+     Sau:   Cv 1, 12-14
+
+222. Chúa Nhật VII Phục Sinh – Năm B
+   bd1_le_trich_tu:
+     Trước:  Cv 1, 15-17. 20a. 20c-26
+     Sau:   Cv 1, 15-17. 20a. 20c-26
+
+223. Chúa Nhật VII Phục Sinh – Năm C
+   bd1_le_trich_tu:
+     Trước:  Cv 7, 55-59ab
+     Sau:   Cv 7, 55-59ab
+
+224. Thứ Hai sau Chúa Nhật VII Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 19, 1-8
+     Sau:   Cv 19, 1-8
+
+225. Thứ Ba sau Chúa Nhật VII Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 20, 17-27
+     Sau:   Cv 20, 17-27
+
+226. Thứ Tư sau Chúa Nhật VII Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 20, 28-38
+     Sau:   Cv 20, 28-38
+
+227. Thứ Năm sau Chúa Nhật VII Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 22, 30; 23, 6-11
+     Sau:   Cv 22, 30; 23, 6-11
+
+228. Thứ Sáu sau Chúa Nhật VII Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 25, 13-21
+     Sau:   Cv 25, 13-21
+
+229. Thứ Bảy sau Chúa Nhật VII Phục sinh
+   bd1_le_trich_tu:
+     Trước:  Cv 28, 16-20. 30-31
+     Sau:   Cv 28, 16-20. 30-31
+
+230. Lễ Vọng – Chúa Thánh Thần Hiện Xuống
+   bd1_le_trich_tu:
+     Trước:  Xh 19,3-8a. 16-20b
+     Sau:   Xh 19,3-8a. 16-20b
+
+231. Lễ Chúa Thánh Thần Hiện Xuống
+   bd1_le_trich_tu:
+     Trước:  Cv 2, 1-11
+     Sau:   Cv 2, 1-11
+
+232. Chúa Giê-su chịu phép rửa – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 42, 1-4. 6-7
+     Sau:   Is 42, 1-4. 6-7
+
+233. Chúa Giê-su chịu phép rửa – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 42, 1-4. 6-7
+     Sau:   Is 42, 1-4. 6-7
+
+234. Chúa Giê-su chịu phép rửa – Năm C
+   bd1_le_trich_tu:
+     Trước:  Is 42, 1-4. 6-7
+     Sau:   Is 42, 1-4. 6-7
+
+235. Chúa Nhật II Thường niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 49, 3. 5-6
+     Sau:   Is 49, 3. 5-6
+
+236. Chúa Nhật II Thường niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  1 Sm 3, 3b-10. 19
+     Sau:   1 Sm 3, 3b-10. 19
+
+237. Chúa Nhật II Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Is 62, 1-5
+     Sau:   Is 62, 1-5
+
+238. Chúa Nhật III Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 9, 1- 4 (Hr 8, 23b – 9, 3)
+     Sau:   Is 9, 1- 4 (Hr 8, 23b – 9, 3)
+
+239. Chúa Nhật III Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Gn 3, 1-5. 10
+     Sau:   Gn 3, 1-5. 10
+
+240. Chúa Nhật III Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Nkm 8, 2-4a. 5-6. 8-10
+     Sau:   Nkm 8, 2-4a. 5-6. 8-10
+
+241. Chúa Nhật IV Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Xp 2, 3; 3, 12-13
+     Sau:   Xp 2, 3; 3, 12-13
+
+242. Chúa Nhật IV Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ðnl 18, 15-20
+     Sau:   Ðnl 18, 15-20
+
+243. Chúa Nhật IV Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Gr 1, 4-5, 17-19
+     Sau:   Gr 1, 4-5, 17-19
+
+244. Chúa Nhật V Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 58, 7-10
+     Sau:   Is 58, 7-10
+
+245. Chúa Nhật V Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  G 7, 1-4. 6-7
+     Sau:   G 7, 1-4. 6-7
+
+246. Chúa Nhật V Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Is 6, 1-2a, 3-8
+     Sau:   Is 6, 1-2a, 3-8
+
+247. Chúa Nhật VI Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Hc 15,16-21
+     Sau:   Hc 15,16-21
+
+248. Chúa Nhật VI Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Lv 13, 1-2. 44-46
+     Sau:   Lv 13, 1-2. 44-46
+
+249. Chúa Nhật VI Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Gr 17, 5-8
+     Sau:   Gr 17, 5-8
+
+250. Chúa Nhật VII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Lv 19,1-2. 17-18
+     Sau:   Lv 19,1-2. 17-18
+
+251. Chúa Nhật VII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 43, 18-19. 21-22. 24b-25
+     Sau:   Is 43, 18-19. 21-22. 24b-25
+
+252. Chúa Nhật VII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  1 Sm 26, 2. 7-9. 12-13. 22-23
+     Sau:   1 Sm 26, 2. 7-9. 12-13. 22-23
+
+253. Chúa Nhật VIII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 49, 14-15
+     Sau:   Is 49, 14-15
+
+254. Chúa Nhật VIII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Hs 2, 14b. 15b. 19-20
+     Sau:   Hs 2, 14b. 15b. 19-20
+
+255. Chúa Nhật VIII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Hc 27, 5-8
+     Sau:   Hc 27, 5-8
+
+256. Chúa Nhật IX Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ðnl 11, 18. 26-28
+     Sau:   Ðnl 11, 18. 26-28
+
+257. Chúa Nhật IX Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  1V 8, 41-43
+     Sau:   1V 8, 41-43
+
+258. Chúa Nhật X Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Hs 6, 3b-6
+     Sau:   Hs 6, 3b-6
+
+259. Chúa Nhật X Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  St 3,9-15
+     Sau:   St 3,9-15
+
+260. Chúa Nhật X Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  1 V 17, 17-24
+     Sau:   1 V 17, 17-24
+
+261. Chúa Nhật XI Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Xh 19, 2-6a
+     Sau:   Xh 19, 2-6a
+
+262. Chúa Nhật XI Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ed 17, 22-24
+     Sau:   Ed 17, 22-24
+
+263. Chúa Nhật XI Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  2 Sm 12, 7-10. 13
+     Sau:   2 Sm 12, 7-10. 13
+
+264. Chúa Nhật XII thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  G 38, 1. 8-11
+     Sau:   G 38, 1. 8-11
+
+265. Chúa Nhật XII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Dcr 12, 10-11
+     Sau:   Dcr 12, 10-11
+
+266. Chúa Nhật XIII thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  2 V 4, 8-11. 14-16a
+     Sau:   2 V 4, 8-11. 14-16a
+
+267. Chúa Nhật XIII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  G Kn 1, 13-15; 2, 23-25
+     Sau:   G Kn 1, 13-15; 2, 23-25
+
+268. Chúa Nhật XIII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  1 V 19, 16b. 19-21
+     Sau:   1 V 19, 16b. 19-21
+
+269. Chúa Nhật XIV Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Dcr 9, 9-10
+     Sau:   Dcr 9, 9-10
+
+270. Chúa Nhật XIV Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ed 2, 2-5
+     Sau:   Ed 2, 2-5
+
+271. Chúa Nhật XIV Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Is 66, 10-14c
+     Sau:   Is 66, 10-14c
+
+272. Chúa Nhật XV Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 55, 10-11
+     Sau:   Is 55, 10-11
+
+273. Chúa Nhật XV Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Am 7, 12-15
+     Sau:   Am 7, 12-15
+
+274. Chúa Nhật XV Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Ðnl 30, 10-14
+     Sau:   Ðnl 30, 10-14
+
+275. Chúa Nhật XVI thường niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Kn 12, 13. 16-19
+     Sau:   Kn 12, 13. 16-19
+
+276. Chúa Nhật XVI Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Gr 23, 1-6
+     Sau:   Gr 23, 1-6
+
+277. Chúa Nhật XVI Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  St 18, 1-10a
+     Sau:   St 18, 1-10a
+
+278. Chúa Nhật XVII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  1 V 3, 5. 7-12
+     Sau:   1 V 3, 5. 7-12
+
+279. Chúa Nhật XVII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  2 V 4, 42-44
+     Sau:   2 V 4, 42-44
+
+280. Chúa Nhật XVII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  St 18, 20-32
+     Sau:   St 18, 20-32
+
+281. Chúa Nhật XVIII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 55, 1-3
+     Sau:   Is 55, 1-3
+
+282. Chúa Nhật XVIII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Xh 16, 2-4. 12-15
+     Sau:   Xh 16, 2-4. 12-15
+
+283. Chúa Nhật XVIII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Gv 1, 2; 2, 21-23
+     Sau:   Gv 1, 2; 2, 21-23
+
+284. Chúa Nhật XIX Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  1 V 19, 9a. 11-13a
+     Sau:   1 V 19, 9a. 11-13a
+
+285. Chúa Nhật XIX Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  1 V 19, 4-8
+     Sau:   1 V 19, 4-8
+
+286. Chúa Nhật XIX Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Kn 18, 6-9
+     Sau:   Kn 18, 6-9
+
+287. Chúa Nhật XX Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 56, 1. 6-7
+     Sau:   Is 56, 1. 6-7
+
+288. Chúa Nhật XX Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Cn 9, 1-6
+     Sau:   Cn 9, 1-6
+
+289. Chúa Nhật XX Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Gr 38, 4-6. 8-10
+     Sau:   Gr 38, 4-6. 8-10
+
+290. Chúa Nhật XXI Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 22, 19-23
+     Sau:   Is 22, 19-23
+
+291. Chúa Nhật XXI Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Gs 24, 1-2a. 15-17. 18b
+     Sau:   Gs 24, 1-2a. 15-17. 18b
+
+292. Chúa Nhật XXI Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Is 66, 18-21
+     Sau:   Is 66, 18-21
+
+293. Chúa Nhật XXII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Gr 20, 7-9
+     Sau:   Gr 20, 7-9
+
+294. Chúa Nhật XXII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ðnl 4, 1-2. 6-8
+     Sau:   Ðnl 4, 1-2. 6-8
+
+295. Chúa Nhật XXII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Hc 3, 19-21. 30-31
+     Sau:   Hc 3, 19-21. 30-31
+
+296. Chúa Nhật XXIII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ed 33, 7-9
+     Sau:   Ed 33, 7-9
+
+297. Chúa Nhật XXIII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 35, 4-7a
+     Sau:   Is 35, 4-7a
+
+298. Chúa Nhật XXIII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Kn 9, 13-18
+     Sau:   Kn 9, 13-18
+
+299. Chúa Nhật XXIV Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Hc 27, 33 – 28, 9
+     Sau:   Hc 27, 33 – 28, 9
+
+300. Chúa Nhật XXIV Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 50, 5-9a
+     Sau:   Is 50, 5-9a
+
+301. Chúa Nhật XXIV Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Xh 32, 7-11. 13-14
+     Sau:   Xh 32, 7-11. 13-14
+
+302. Chúa Nhật XXV Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 55, 6-9
+     Sau:   Is 55, 6-9
+
+303. Chúa Nhật XXV Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Kn 2, 12. 17-20
+     Sau:   Kn 2, 12. 17-20
+
+304. Chúa Nhật XXV Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Am 8, 4-7
+     Sau:   Am 8, 4-7
+
+305. Chúa Nhật XXVI Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ed 18, 25-28
+     Sau:   Ed 18, 25-28
+
+306. Chúa Nhật XXVI Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ds 11, 25-29
+     Sau:   Ds 11, 25-29
+
+307. Chúa Nhật XXVI Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Am 6, 1a. 4-7
+     Sau:   Am 6, 1a. 4-7
+
+308. Chúa Nhật XXVII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 5, 1-7
+     Sau:   Is 5, 1-7
+
+309. Chúa Nhật XXVII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  St 2, 18-24
+     Sau:   St 2, 18-24
+
+310. Chúa Nhật XXVII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Kb 1, 2-3; 2, 2-4
+     Sau:   Kb 1, 2-3; 2, 2-4
+
+311. Chúa Nhật XXVIII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 25, 6-10a
+     Sau:   Is 25, 6-10a
+
+312. Chúa Nhật XXVIII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Kn 7, 7-11
+     Sau:   Kn 7, 7-11
+
+313. Chúa Nhật XXVIII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  2 V 5, 14-17
+     Sau:   2 V 5, 14-17
+
+314. Chúa Nhật XXIX Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Is 45, 1. 4-6
+     Sau:   Is 45, 1. 4-6
+
+315. Chúa Nhật XXIX Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Is 53, 10-11
+     Sau:   Is 53, 10-11
+
+316. Chúa Nhật XXIX Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Xh 17, 8-13
+     Sau:   Xh 17, 8-13
+
+317. Chúa Nhật XXX Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Gr 31, 7-9
+     Sau:   Gr 31, 7-9
+
+318. Chúa Nhật XXX Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Hc 35, 15b-17. 20-22a
+     Sau:   Hc 35, 15b-17. 20-22a
+
+319. Chúa Nhật XXXI Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ml 1, 14b – 2, 2b. 8-10
+     Sau:   Ml 1, 14b – 2, 2b. 8-10
+
+320. Chúa Nhật XXXI Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ðnl 6, 2-6
+     Sau:   Ðnl 6, 2-6
+
+321. Chúa Nhật XXXI Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Kn 11, 23 – 12, 2
+     Sau:   Kn 11, 23 – 12, 2
+
+322. Chúa nhật XXXII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Kn 6, 13-17 (Hl 12-16)
+     Sau:   Kn 6, 13-17 (Hl 12-16)
+
+323. Chúa Nhật XXXII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  V 17, 10-16
+     Sau:   V 17, 10-16
+
+324. Chúa nhật XXXII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  2 Mcb 7, 1-2. 9-14
+     Sau:   2 Mcb 7, 1-2. 9-14
+
+325. Chúa Nhật XXXIII Thường Niên – Năm A
+   bd1_le_trich_tu:
+     Trước:  Cn 31, 10-13, 19-20. 30-31
+     Sau:   Cn 31, 10-13, 19-20. 30-31
+
+326. Chúa nhật XXXIII Thường Niên – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ðn 12, 1-3
+     Sau:   Ðn 12, 1-3
+
+327. Chúa nhật XXXIII Thường Niên – Năm C
+   bd1_le_trich_tu:
+     Trước:  Ml 4, 1-2a
+     Sau:   Ml 4, 1-2a
+
+328. CN XXXIV TN Năm A – Chúa Ki-tô Vua vũ trụ
+   bd1_le_trich_tu:
+     Trước:  Ed 34, 11-12. 15-17
+     Sau:   Ed 34, 11-12. 15-17
+
+329. CN XXXIV TN Năm B – Chúa Ki-tô Vua vũ trụ
+   bd1_le_trich_tu:
+     Trước:  Ðn 7, 13-14
+     Sau:   Ðn 7, 13-14
+
+330. CN XXXIV TN Năm C - Chúa Ki-tô Vua vũ trụ 
+   bd1_le_trich_tu:
+     Trước:  2 Sm 5, 1-3
+     Sau:   2 Sm 5, 1-3
+
+331. Chúa Nhật Lễ Chúa Ba Ngôi – Năm A
+   bd1_le_trich_tu:
+     Trước:  Xh 34, 4b-6. 8-9
+     Sau:   Xh 34, 4b-6. 8-9
+
+332. Chúa Nhật Lễ Chúa Ba Ngôi – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ðnl 4, 32-34. 39-40
+     Sau:   Ðnl 4, 32-34. 39-40
+
+333. Chúa Nhật Lễ Chúa Ba Ngôi – Năm C
+   bd1_le_trich_tu:
+     Trước:  Cn 8, 22-31
+     Sau:   Cn 8, 22-31
+
+334. Chúa Nhật Lễ Mình Máu Thánh – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ðnl 8, 2-3. 14b-16a
+     Sau:   Ðnl 8, 2-3. 14b-16a
+
+335. Chúa Nhật Lễ Mình Máu Thánh – Năm B
+   bd1_le_trich_tu:
+     Trước:  Xh 24, 3-8
+     Sau:   Xh 24, 3-8
+
+336. Chúa Nhật Lễ Mình Máu Thánh – Năm C
+   bd1_le_trich_tu:
+     Trước:  St 14, 18-20
+     Sau:   St 14, 18-20
+
+337. Lễ Thánh Tâm Chúa Giê-su – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ðnl 7, 6-11
+     Sau:   Ðnl 7, 6-11
+
+338. Lễ Thánh Tâm Chúa Giê-su – Năm B
+   bd1_le_trich_tu:
+     Trước:  Hs 11, 1b, 3-4, 8c-9
+     Sau:   Hs 11, 1b, 3-4, 8c-9
+
+339. Lễ Thánh Tâm Chúa Giê-su – Năm C
+   bd1_le_trich_tu:
+     Trước:  Ed 34, 11-16
+     Sau:   Ed 34, 11-16
+
+340. Chúa Hiển Dung – Năm A
+   bd1_le_trich_tu:
+     Trước:  Ðn 7, 9-10. 13-14
+     Sau:   Ðn 7, 9-10. 13-14
+
+341. Chúa Hiển Dung – Năm B
+   bd1_le_trich_tu:
+     Trước:  Ðn 7, 9-10. 13-14
+     Sau:   Ðn 7, 9-10. 13-14
+
+342. Chúa Hiển Dung – Năm C
+   bd1_le_trich_tu:
+     Trước:  Ðn 7, 9-10. 13-14
+     Sau:   Ðn 7, 9-10. 13-14
+
+
+=== TẬT CẢ: 342 documents đã được cập nhật ===
+

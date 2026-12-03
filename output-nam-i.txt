@@ -1,0 +1,606 @@
+﻿✓ Đã kết nối đến database
+
+=== DANH SÁCH NGÀY LỄ CHỨA "NĂM I" ===
+
+1. Thứ Ba tuần I Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 2, 5-12
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 1, 9-20
+2. Thứ Ba tuần II Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 6, 10-20
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 16, 1-13
+3. Thứ Ba tuần III Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 10, 1-10
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 6, 12b-15, 17-19
+4. Thứ Ba tuần IV Thường niên
+   - bd1_le_trich_tu: (Năm I): Dt 12, 1-4
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 18, 9-10. 14b. 24-25a. 30 – 19, 3
+5. Thứ Ba tuần IX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tob 2, 10-23
+   - bd1_chan_trich_tu: (Năm II) 2 Pr 3, 12-15a. 17-18
+6. Thứ Ba tuần V Thường niên
+   - bd1_le_trich_tu: (Năm I) St 1, 20 – 2, 4a
+   - bd1_chan_trich_tu: (Năm II) 1 V 8, 22-23. 27-30
+7. Thứ Ba tuần VI Thường niên
+   - bd1_le_trich_tu: (Năm I) St 6,5-8;7,1-5.10
+   - bd1_chan_trich_tu: (Năm II) Gc 1, 12-18
+8. Thứ Ba tuần VII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 2, 1-13 (Hl 1-11)
+   - bd1_chan_trich_tu: (Năm II) Gc 4, 1-10
+9. Thứ Ba tuần VIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 35, 1-15 (Gr 1-12)
+   - bd1_chan_trich_tu: (Năm II) 1 Pr 1, 10-16
+10. Thứ Ba tuần X Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 1, 18-22
+   - bd1_chan_trich_tu: (Năm II) 1 V 17, 7-16
+11. Thứ Ba tuần XI Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 8, 1-9
+   - bd1_chan_trich_tu: (Năm II) 1 V 21, 17-29
+12. Thứ Ba tuần XII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 13, 2. 5-18
+   - bd1_chan_trich_tu: (Năm II) 2 V 19, 9b-11. 14-21. 31-35a. 36
+13. Thứ Ba tuần XIII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 19, 15-29
+   - bd1_chan_trich_tu: (Năm II) Am 3, 1-8; 4, 11-12
+14. Thứ Ba tuần XIV Thường niên
+   - bd1_le_trich_tu: (Năm I) St 32, 22-32 (Gr 23-33)
+   - bd1_chan_trich_tu: (Năm II) Hs 8, 4-7. 11-13
+15. Thứ Ba tuần XIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðnl 31, 1-8
+   - bd1_chan_trich_tu: (Năm II) Ed 2, 8 – 3, 4
+16. Thứ Ba tuần XV Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 2, 1-15a
+   - bd1_chan_trich_tu: (Năm II) Is 7, 1-9
+17. Thứ Ba tuần XVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 14, 21 – 15, 1
+   - bd1_chan_trich_tu: (Năm II) Mk 7, 14-15. 18-20
+18. Thứ Ba tuần XVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 33, 7-11; 34, 5b-9. 28
+   - bd1_chan_trich_tu: (Năm II) Gr 14, 17-22
+19. Thứ Ba tuần XVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ds 12, 1-13
+   - bd1_chan_trich_tu: (Năm II) Gr 30, 1-2. 12-15. 18-22
+20. Thứ Ba tuần XX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tl 6, 11-24a
+   - bd1_chan_trich_tu: (Năm II) Ed 28, 1-10
+21. Thứ Ba tuần XXI Thường niên
+   - bd1_le_trich_tu: (Năm I)  1 Tx 2, 1-8
+   - bd1_chan_trich_tu: (Năm II) 2 Tx 2, 1-3a. 13-16
+22. Thứ Ba tuần XXII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tx 5, 1-6. 9-11
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 2, 10b-16
+23. Thứ Ba tuần XXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 2, 6-15
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 6, 1-11
+24. Thứ Ba tuần XXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 3, 1-13
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 12, 12-14. 27-31a
+25. Thứ Ba tuần XXIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 5, 12. 15b. 17-19. 20b-21
+   - bd1_chan_trich_tu: (Năm II) Ep 2, 12-22
+26. Thứ Ba tuần XXV Thường niên
+   - bd1_le_trich_tu: (Năm I) Esd 6, 7-8. 12b. 14-20
+   - bd1_chan_trich_tu: (Năm II) Cn 21, 1-6. 10-13
+27. Thứ Ba tuần XXVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Dcr 8, 20-23
+   - bd1_chan_trich_tu: (Năm II) G 3, 1-3. 11-17. 20-23
+28. Thứ Ba tuần XXVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Gn 3, 1-10
+   - bd1_chan_trich_tu: (Năm II) Gl 1, 13-24
+29. Thứ Ba tuần XXVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 1, 16-25
+   - bd1_chan_trich_tu: (Năm II) Gl 4, 31b – 5, 6
+30. Thứ Ba tuần XXX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 8, 18-25
+   - bd1_chan_trich_tu: (Năm II) Ep 5, 21-33
+31. Thứ Ba tuần XXXI Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 12, 5-16
+   - bd1_chan_trich_tu: (Năm II) Pl 2, 5-11
+32. Thứ Ba tuần XXXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Kn 2, 23 – 3, 9
+   - bd1_chan_trich_tu: (Năm II) Tt 2, 1-8. 11-14
+33. Thứ Ba tuần XXXIII Thường niên
+   - bd1_le_trich_tu: (Năm I)  2 Mcb 6, 18-31
+   - bd1_chan_trich_tu: (Năm II) Kh 3, 1-6. 14-22
+34. Thứ Ba tuần XXXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðn 2, 31-45
+   - bd1_chan_trich_tu: (Năm II) Kh 14, 14-19
+35. Thứ Bảy tuần I Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 4, 12-16
+   - bd1_chan_trich_tu: (Năm II) Sm 9, 1-4. 17-19; 10, 1a
+36. Thứ Bảy tuần II Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 9, 2-3, 11-14
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 1, 1-4, 11-12. 19. 23-27
+37. Thứ Bảy tuần III Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 11, 1-2. 8-19
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 12, 1-7a, 10-17
+38. Thứ Bảy tuần IV Thường niên
+   - bd1_le_trich_tu: (Năm I): Dt 13, 15-17, 20-21
+   - bd1_chan_trich_tu: (Năm II) 1 V 3, 4-13
+39. Thứ Bảy tuần IX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tob 12, 1-5.20
+   - bd1_chan_trich_tu: (Năm II) 2 Tm 4, 1-8
+40. Thứ Bảy tuần V Thường niên
+   - bd1_le_trich_tu: (Năm I) St 3, 9-24
+   - bd1_chan_trich_tu: (Năm II) 1 V 12, 26-32; 13, 33-34
+41. Thứ Bảy tuần VI Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 11, 1-7
+   - bd1_chan_trich_tu: (Năm II) Gc 3, 1-10
+42. Thứ Bảy tuần VII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 17, 1-13 (HI 1-15)
+   - bd1_chan_trich_tu: (Năm II) Gc 5, 13-20
+43. Thứ Bảy tuần VIII Thường Niên
+   - bd1_le_trich_tu: (Năm I) Hc 51, 17-27
+   - bd1_chan_trich_tu: (Năm II) Gđ 17, 20b-25
+44. Thứ Bảy tuần X Thường niên
+   - bd1_le_trich_tu: (Năm I) 2Cor 5, 14-21
+   - bd1_chan_trich_tu: (Năm II) 1 V 19, 19-21
+45. Thứ Bảy tuần XI Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 12, 1-10
+   - bd1_chan_trich_tu: (Năm II) 2 Sb 24, 17-25
+46. Thứ Bảy tuần XII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 18, 1-15
+   - bd1_chan_trich_tu: (Năm II) Ac 2, 2. 10-14. 18-19
+47. Thứ Bảy tuần XIII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 27, 1-5. 15-29
+   - bd1_chan_trich_tu: (Năm II) Am 9, 11-15
+48. Thứ Bảy tuần XIV Thường niên
+   - bd1_le_trich_tu: (Năm I) St 49, 29-33; 50, 15-24
+   - bd1_chan_trich_tu: (Năm II) Is 6, 1-8
+49. Thứ Bảy tuần XIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Gs 24, 14-29
+   - bd1_chan_trich_tu: (Năm II) Ed 18, 1-10. 13b. 30. 32
+50. Thứ Bảy tuần XV Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 12, 37 – 42
+   - bd1_chan_trich_tu: (Năm II) Mk 2, 1-5
+51. Thứ Bảy tuần XVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 24, 3-8
+   - bd1_chan_trich_tu: (Năm II) Gr 7, 1-11
+52. Thứ Bảy tuần XVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Lv 25, 1. 8-17
+   - bd1_chan_trich_tu: (Năm II) Gr 26, 11-16. 24
+53. Thứ Bảy tuần XVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðnl 6, 4-13
+   - bd1_chan_trich_tu: (Năm II) Kb 1, 12 – 2, 4
+54. Thứ Bảy tuần XX Thường niên
+   - bd1_chan_trich_tu: (Năm II) Ed 43, 1-7a
+55. Thứ Bảy tuần XXI Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tx 4, 9-11
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 1, 26-31
+56. Thứ Bảy tuần XXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 1, 21-23
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 4, 6-15 (hoặc 9-15)
+57. Thứ Bảy tuần XXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 1, 15-17
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 10, 14-22a
+58. Thứ Bảy tuần XXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 6, 13-16
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 15, 35-37. 42-49
+59. Thứ Bảy tuần XXIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 8, 1-11
+   - bd1_chan_trich_tu: (Năm II) Ep 4, 7-16
+60. Thứ Bảy tuần XXV Thường niên
+   - bd1_le_trich_tu: (Năm I) Dcr 2, 1-5. 10-11a
+   - bd1_chan_trich_tu: (Năm II) Gv 11, 9 – 12, 8
+61. Thứ Bảy tuần XXVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Br 4, 5-12. 27-29
+   - bd1_chan_trich_tu: (Năm II) G 42, 1-3. 5-6. 12-16
+62. Thứ Bảy tuần XXVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ge 3, 12-21
+   - bd1_chan_trich_tu: (Năm II) Gl 3, 22-29
+63. Thứ Bảy tuần XXVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 4, 13. 16-18
+   - bd1_chan_trich_tu: (Năm II) Ep 1, 15-23
+64. Thứ Bảy tuần XXX Thường niên
+   - bd1_le_trich_tu: (Năm I)  Rm 11, 1-2a. 11-12. 25-29
+   - bd1_chan_trich_tu: (Năm II) Pl 1, 18b-26
+65. Thứ Bảy tuần XXXI Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 16, 3-9. 16. 22-27
+   - bd1_chan_trich_tu: (Năm II) Pl 4, 10-19
+66. Thứ Bảy tuần XXXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Kn 18, 14-16; 19, 6-9
+   - bd1_chan_trich_tu: (Năm II) 3 Ga 5-8
+67. Thứ Bảy tuần XXXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Mcb 6, 1-13
+   - bd1_chan_trich_tu: (Năm II) Kh 11, 4-12
+68. Thứ Bảy tuần XXXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðn 7, 15-27
+   - bd1_chan_trich_tu: (Năm II) Kh 22, 1-7
+69. Thứ Hai tuần I Thường niên
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 1, 1-8
+70. Thứ Hai tuần II Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 5, 1-10
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 15, 16-23
+71. Thứ Hai tuần III Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 9, 15. 24-28
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 5, 1-7. 10
+72. Thứ Hai tuần IV Thường niên
+   - bd1_le_trich_tu: (Năm I): Dt 11, 32-40
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 15, 13-14. 30; 16, 5-13a
+73. Thứ Hai tuần IX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tb 1, 1a. 2; 2, 1-9
+   - bd1_chan_trich_tu: (Năm II) 2 Pr 1, 1-7
+74. Thứ Hai tuần V Thường niên
+   - bd1_le_trich_tu: (Năm I) St 1, 1-19
+   - bd1_chan_trich_tu: (Năm II) 1 V 8, 1-7. 9-13
+75. Thứ Hai tuần VI Thường niên
+   - bd1_le_trich_tu: (Năm I) St 4,1-15.25
+   - bd1_chan_trich_tu: (Năm II) Gc 1, 1-11
+76. Thứ Hai tuần VII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 1, 1-10
+   - bd1_chan_trich_tu: (Năm II) Gc 3, 13-18
+77. Thứ Hai tuần VIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 17, 20-28 (Gr 24-29)
+   - bd1_chan_trich_tu: (Năm II) 1 Pr 1, 3-9
+78. Thứ Hai tuần X Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 1, 1-7
+   - bd1_chan_trich_tu: (Năm II) 1 V 17, 1-6
+79. Thứ Hai tuần XI Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 6, 1-10
+   - bd1_chan_trich_tu: (Năm II) 1 V 21, 1-16
+80. Thứ Hai tuần XII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 12, 1-9
+   - bd1_chan_trich_tu: (Năm II) 2 V 17, 5-8. 13-15a. 18
+81. Thứ Hai tuần XIII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 18, 16-33
+   - bd1_chan_trich_tu: (Năm II) Am 2, 6-10. 13-16
+82. Thứ Hai tuần XIV Thường niên
+   - bd1_le_trich_tu: (Năm I) St 28, 10-22a
+   - bd1_chan_trich_tu: (Năm II) Hs 2, 14. 15-16. 19-20
+83. Thứ Hai tuần XIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðnl 10, 12-22
+   - bd1_chan_trich_tu: (Năm II) Ed 1, 2-5. 24 – 2, 1a (Hebr 1, 2-5. 24-28c)
+84. Thứ Hai tuần XV Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 1, 8-14. 22
+   - bd1_chan_trich_tu: (Năm II) Is 1, 10-17
+85. Thứ Hai tuần XVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 14, 5-18
+   - bd1_chan_trich_tu: (Năm II) Mk 6, 1-4. 6-8
+86. Thứ Hai tuần XVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 32, 15-24. 30-34
+   - bd1_chan_trich_tu: (Năm II) Gr 13, 1-11
+87. Thứ Hai tuần XVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ds 11, 4b-15
+   - bd1_chan_trich_tu: (Năm II) Gr 28, 1-17
+88. Thứ Hai tuần XX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tl 2, 11-19
+   - bd1_chan_trich_tu: (Năm II) Ed 24, 15-24
+89. Thứ Hai tuần XXI Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tx 1, 1-5. 8b-10
+   - bd1_chan_trich_tu: (Năm II) Tx 1, 1-5. 11b-12
+90. Thứ Hai tuần XXII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tx 4, 13-17
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 2, 1-5
+91. Thứ Hai tuần XXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 1, 24 – 2, 3
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 5, 1-8
+92. Thứ Hai tuần XXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 2, 1-8
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 11, 17-26
+93. Thứ Hai tuần XXIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 4, 20-25
+   - bd1_chan_trich_tu: (Năm II) Ep 2, 1-10
+94. Thứ Hai tuần XXV Thường niên
+   - bd1_le_trich_tu: (Năm I) Esd 1, 1-6
+   - bd1_chan_trich_tu: (Năm II) Cn 3, 27-34 {hoặc 27-35}
+95. Thứ Hai tuần XXVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Dcr 8, 1-8
+   - bd1_chan_trich_tu: (Năm II) G 1, 6-22
+96. Thứ Hai tuần XXVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Gn 1, 1 – 2, 1. 11
+   - bd1_chan_trich_tu: (Năm II) Gl 1, 6-12
+97. Thứ Hai tuần XXVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 1, 1-7
+   - bd1_chan_trich_tu: (Năm II) Gl 4, 22-24. 26-27. 31 – 5, 1
+98. Thứ Hai tuần XXX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 8, 12-17
+   - bd1_chan_trich_tu: (Năm II) Ep 4, 32 – 5, 8
+99. Thứ Hai tuần XXXI Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 11, 29-36
+   - bd1_chan_trich_tu: (Năm II) Pl 2, 1-4
+100. Thứ Hai tuần XXXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Kn 1, 1-7
+   - bd1_chan_trich_tu: (Năm II) Tt 1, 1-9
+101. Thứ Hai tuần XXXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Mcb 1, 11-16. 43-45. 57-60. 65-67
+   - bd1_chan_trich_tu: (Năm II) Kh 1, 1-4; 2, 1-5a
+102. Thứ Hai tuần XXXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðn 1, 1-6. 8-20
+   - bd1_chan_trich_tu: (Năm II) Kh 14, 1-3, 4b-5
+103. Thứ Năm tuần I Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 3, 7-14
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 4, 1-11
+104. Thứ Năm tuần II Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 7, 25 – 8, 6
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 18, 6-9; 19, 1-7
+105. Thứ Năm tuần III Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 10, 19-25
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 7, 18-19. 24-29
+106. Thứ Năm tuần IV Thường niên
+   - bd1_le_trich_tu: (Năm I): Dt 12, 18-19. 21-24
+107. Thứ Năm tuần IX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tb 6, 10-11a; 7, 1. 9-17; 8, 4-10
+   - bd1_chan_trich_tu: (Năm II) 2 Tm 2, 8-15
+108. Thứ Năm tuần V Thường niên
+   - bd1_le_trich_tu: (Năm I) St 2, 18-25
+   - bd1_chan_trich_tu: (Năm II) 1 V 11, 4-13
+109. Thứ Năm tuần VI Thường niên
+   - bd1_le_trich_tu: (Năm I) St 9, 1-13
+   - bd1_chan_trich_tu: (Năm II) Gc 2, 1-9
+110. Thứ Năm tuần VII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 5, 1-10 (Gr 1-8)
+   - bd1_chan_trich_tu: (Năm II) Gc 5, 1-6
+111. Thứ Năm tuần VIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 42, 15-26
+   - bd1_chan_trich_tu: (Năm II) 1 Pr 2, 2-5. 9-12
+112. Thứ Năm tuần X Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 3, 15 – 4, 1. 3-6
+   - bd1_chan_trich_tu: (Năm II) 1 V 18, 41-46
+113. Thứ Năm tuần XI Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 11, 1-11
+   - bd1_chan_trich_tu: (Năm II) Hc 48, 1-15 (Gr 1-14)
+114. Thứ Năm tuần XII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 16, 1-12. 15-16
+   - bd1_chan_trich_tu: (Năm II) 2 V 24, 8-17
+115. Thứ Năm tuần XIII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 22, 1-19
+   - bd1_chan_trich_tu: (Năm II) Am 7, 10-17
+116. Thứ Năm tuần XIV Thường niên
+   - bd1_le_trich_tu: (Năm I) St 44, 18-21. 23b-29; 45, 1-5
+   - bd1_chan_trich_tu: (Năm II) Hs 11, 1b, 3-4, 8c-9
+117. Thứ Năm tuần XIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Gs 3, 7-10a. 11. 13-17
+   - bd1_chan_trich_tu: (Năm II) Ed 12, 1-12
+118. Thứ Năm tuần XV Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 3, 13-20
+   - bd1_chan_trich_tu: (Năm II) Is 26, 7-9. 12. 16-19
+119. Thứ Năm tuần XVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 19, 1-2. 9-11. 16-20b
+   - bd1_chan_trich_tu: (Năm II) Gr 2, 1-3. 7-8. 12-13
+120. Thứ Năm tuần XVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 40, 14-19. 32-36
+   - bd1_chan_trich_tu: (Năm II) Gr 18, 1-6
+121. Thứ Năm tuần XVIII Thường niên
+   - bd1_le_trich_tu: (Năm I)  Ds 20, 1-13
+   - bd1_chan_trich_tu: (Năm II) Gr 31, 31-34
+122. Thứ Năm tuần XX Thường niên
+   - bd1_le_trich_tu: (Năm I)  Tl 11, 29-39a
+   - bd1_chan_trich_tu: (Năm II) Ed 36, 23-28
+123. Thứ Năm tuần XXI Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tx 3, 7-13
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 1, 1-9
+124. Thứ Năm tuần XXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 1, 9-14
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 3, 18-23
+125. Thứ Năm tuần XXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 3, 12-17
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 8, 1b-7, 11-13
+126. Thứ Năm tuần XXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 4, 12-16
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 15, 1-11
+127. Thứ Năm tuần XXIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 6, 19-23
+   - bd1_chan_trich_tu: (Năm II) Ep 3, 14-21
+128. Thứ Năm tuần XXV Thường niên
+   - bd1_le_trich_tu: (Năm I) Kg 1, 1-8
+   - bd1_chan_trich_tu: (Năm II) Gv 1, 2-11
+129. Thứ Năm tuần XXVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Nkm 8, 1-4a. 5-6. 7b-12
+   - bd1_chan_trich_tu: (Năm II) G 19, 21-27
+130. Thứ Năm tuần XXVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ml 3, 13 – 4, 2a
+   - bd1_chan_trich_tu: (Năm II) Gl 3, 1-5
+131. Thứ Năm tuần XXVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 3, 21-30a
+   - bd1_chan_trich_tu: (Năm II) Ep 1, 1-10
+132. Thứ Năm tuần XXX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 8, 31b-39
+   - bd1_chan_trich_tu: (Năm II) Ep 6, 10-20
+133. Thứ Năm tuần XXXI Thường niên
+   - bd1_le_trich_tu: ( Năm I)  Rm 14, 7-12
+   - bd1_chan_trich_tu: (Năm II) Pl 3, 3-8
+134. Thứ Năm tuần XXXII Thường niên
+   - bd1_le_trich_tu:  (Năm I) Kn 7, 22 – 8, 1
+   - bd1_chan_trich_tu: (Năm II) Plm 7-20
+135. Thứ Năm tuần XXXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Mcb 2, 15-29
+   - bd1_chan_trich_tu: (Năm II) Kh 5, 1-10
+136. Thứ Năm tuần XXXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðn 6, 11-27
+   - bd1_chan_trich_tu: (Năm II) Kh 18, 1-2, 21-23; 19, 1-3. 9a
+137. Thứ Sáu tuần I Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 4, 1-5. 11
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 8,4-7.10-22a
+138. Thứ Sáu tuần II Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 8, 6-13
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 24, 3-21
+139. Thứ Sáu tuần III Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 10, 32-39
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 11, 1-4a. 5-10b. 13-17
+140. Thứ Sáu tuần IX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tob 11, 5-17
+   - bd1_chan_trich_tu: (Năm II) 2 Tm 3, 10-17
+141. Thứ Sáu tuần V Thường niên
+   - bd1_le_trich_tu: (Năm I) St 3, 1-8
+   - bd1_chan_trich_tu: (Năm II) 1 V 11, 29-32; 12, 19
+142. Thứ Sáu tuần VI Thường niên
+   - bd1_le_trich_tu: (Năm I)  St 11, 1-9
+   - bd1_chan_trich_tu: (Năm II) Gc 2, 14-24. 26
+143. Thứ Sáu tuần VII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 6, 5-17
+   - bd1_chan_trich_tu: (Năm II) Gc 5, 9-12
+144. Thứ Sáu tuần VIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 44, 1. 9-13
+   - bd1_chan_trich_tu: (Năm II) 1 Pr 4, 7-13
+145. Thứ Sáu tuần X Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 4, 7-15
+   - bd1_chan_trich_tu: (Năm II) 1 V 19, 9a. 11-16
+146. Thứ Sáu tuần XI thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 11, 18. 21b-30
+   - bd1_chan_trich_tu: (Năm II) 2 V 11, 1-4. 9-18. 20
+147. Thứ Sáu tuần XII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 17,1.9-10.15-22
+   - bd1_chan_trich_tu: (Năm II) 2 V 25, 1-12
+148. Thứ Sáu tuần XIII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 23, 1-4. 19; 24, 1-8. 62-67
+   - bd1_chan_trich_tu: (Năm II) Am 8, 4-6. 9-12
+149. Thứ Sáu tuần XIV Thường niên
+   - bd1_le_trich_tu: (Năm I) St 46, 1-7. 28-30
+   - bd1_chan_trich_tu: (Năm II) Hs 14, 2-10
+150. Thứ Sáu tuần XIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Gs 24, 1-13
+   - bd1_chan_trich_tu: (Năm II) Ed 16, 1-15. 60. 63
+151. Thứ Sáu tuần XV thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 11, 10 – 12, 14
+   - bd1_chan_trich_tu: (Năm II) Is 38, 1-6. 21-22. 7-8
+152. Thứ Sáu tuần XVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 20, 1-17
+   - bd1_chan_trich_tu: (Năm II) Gr 3, 14-17
+153. Thứ Sáu tuần XVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Lv 23, 1. 4-11. 15-16. 27. 34b-37
+   - bd1_chan_trich_tu: (Năm II) Gr 26, 1-9
+154. Thứ Sáu tuần XVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðnl 4, 32-40
+   - bd1_chan_trich_tu: (Năm II) Nk 1, 15; 2, 2; 3, 1-3. 6-7
+155. Thứ Sáu tuần XX Thường niên
+   - bd1_le_trich_tu: (Năm I) R 1, 1. 3-6. 14b-16. 22
+   - bd1_chan_trich_tu: (Năm II) Ed 37, 1-14
+156. Thứ Sáu tuần XXI Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tx 4, 1-8
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 1, 17-25
+157. Thứ Sáu tuần XXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 1, 15-20
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 4, 1-5
+158. Thứ Sáu tuần XXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 1, 1-2. 12-14
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 9, 16-19. 22b-27
+159. Thứ Sáu tuần XXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 6, 2c-12
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 15, 12-20
+160. Thứ Sáu tuần XXIX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 7, 18-25a
+   - bd1_chan_trich_tu: (Năm II) Ep 4, 1-6
+161. Thứ Sáu tuần XXV Thường niên
+   - bd1_le_trich_tu: (Năm I) Kg 2, 1b-10
+   - bd1_chan_trich_tu: (Năm II) Gv 3, 1-11
+162. Thứ Sáu tuần XXVI Thường niên
+   - bd1_le_trich_tu:  (Năm I) Br 1, 15-22
+163. Thứ Sáu tuần XXVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ge 1, 13-15; 2, 1-2
+   - bd1_chan_trich_tu: (Năm II) Gl 3, 7-14
+164. Thứ Sáu tuần XXVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 4, 1-8
+   - bd1_chan_trich_tu: (Năm II) Ep 1, 11-14
+165. Thứ Sáu tuần XXX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 9, 1-5
+   - bd1_chan_trich_tu: (Năm II) Pl 1, 1-11
+166. Thứ Sáu tuần XXXI Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 15, 14-21
+   - bd1_chan_trich_tu: (Năm II) Pl 3, 17 – 4, 1
+167. Thứ Sáu tuần XXXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Kn 13, 1-9
+   - bd1_chan_trich_tu: (Năm II) 2 Ga 4-9
+168. Thứ Sáu tuần XXXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Mcb 4, 36-37, 52-59
+   - bd1_chan_trich_tu: (Năm II) Kh 10, 8-11
+169. Thứ Sáu tuần XXXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðn 7, 2-14
+   - bd1_chan_trich_tu: (Năm II) Kh 20, 1-4. 11 – 21, 2
+170. Thứ Tư tuần I Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 2, 14-18
+   - bd1_chan_trich_tu: (Năm II) Sm 3, 1-10. 19-20
+171. Thứ Tư tuần II Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 7, 1-3. 15-17
+   - bd1_chan_trich_tu: (Năm II) 1 Sm 17, 32-33. 37. 40-51
+172. Thứ Tư tuần III Thường niên
+   - bd1_le_trich_tu: (Năm I) Dt 10, 11-18
+   - bd1_chan_trich_tu: (Năm II) 2 Sm 7, 4-17
+173. Thứ Tư tuần IV Thường niên
+   - bd1_le_trich_tu: (Năm I): Dt 12, 4-7. 11-15
+   - bd1_chan_trich_tu: (Năm II): 2 Sm 24, 2. 9-17
+174. Thứ Tư tuần IX Thường niên
+   - bd1_le_trich_tu: (Năm I) Tb 3, 1-11. 24-25 (Gr1-11. 16)
+   - bd1_chan_trich_tu: (Năm II) 2 Tm 1, 1-3. 6-12
+175. Thứ Tư tuần VI Thường niên
+   - bd1_le_trich_tu: (Năm I) St 8, 6-13. 20-22
+   - bd1_chan_trich_tu: (Năm II) Gc 1, 19-27
+176. Thứ Tư tuần VII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 4, 12-22 (Gr 11-19)
+   - bd1_chan_trich_tu: (Năm II) Gc 4, 13b-18 (Gr 13-17)
+177. Thứ Tư tuần VIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Hc 36, 1-2a. 5-6. 13-19
+   - bd1_chan_trich_tu: (Năm II) 1 Pr 1, 18-25
+178. Thứ Tư tuần X Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 3, 4-11
+   - bd1_chan_trich_tu: (Năm II) 1 1 V 18, 20-39
+179. Thứ Tư tuần XI Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Cr 9, 6-11
+   - bd1_chan_trich_tu: (Năm II) 2 V 2, 1. 6-14
+180. Thứ Tư tuần XII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 15, 1-12. 17-18
+   - bd1_chan_trich_tu: (Năm II) 2 V 22, 8-13; 23, 1-3
+181. Thứ Tư tuần XIII Thường niên
+   - bd1_le_trich_tu: (Năm I) St 21, 5.8-20
+   - bd1_chan_trich_tu: (Năm II) Am 5, 14-15. 21-24
+182. Thứ Tư tuần XIV Thường niên
+   - bd1_le_trich_tu: (Năm I) St 41, 55-57; 42, 5-7a. 17-24a
+   - bd1_chan_trich_tu: (Năm II) Hs 10, 1-3. 7-8. 12
+183. Thứ Tư tuần XIX Thường niên
+   - bd1_chan_trich_tu: (Năm II) Ed 9, 1-7; 10, 18-22
+184. Thứ Tư tuần XV Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 3, 1-6. 9-12
+   - bd1_chan_trich_tu: (Năm II) Is 10, 5-7. 13-16
+185. Thứ Tư tuần XVI Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 16, 1-5. 9-15
+   - bd1_chan_trich_tu: (Năm II) Gr 1, 1. 4-10
+186. Thứ Tư tuần XVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Xh 34, 29-35
+   - bd1_chan_trich_tu: (Năm II) Gr 15, 10. 16-21
+187. Thứ Tư tuần XVIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Ds 13, 1-3a. 26-14, 1. 26-29. 34-35
+   - bd1_chan_trich_tu: (Năm II) Gr 31, 1-7
+188. Thứ Tư tuần XX Thường niên
+   - bd1_chan_trich_tu: (Năm II) Ed 34, 1-11
+189. Thứ Tư tuần XXI Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tx 2, 9-13
+   - bd1_chan_trich_tu: (Năm II) 2 Tx 3, 6-10. 16-18
+190. Thứ Tư tuần XXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 1, 1-8
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 3, 1-9
+191. Thứ Tư tuần XXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) Cl 3, 1-11
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 7, 25-31
+192. Thứ Tư tuần XXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) 1 Tm 3, 14-16
+   - bd1_chan_trich_tu: (Năm II) 1 Cr 12, 31 – 13, 13
+193. Thứ Tư tuần XXIX Thường niên
+   - bd1_chan_trich_tu: (Năm II) Ep 3, 2-12
+194. Thứ Tư tuần XXV Thường niên
+   - bd1_le_trich_tu: (Năm I) Esd 9, 5-9
+   - bd1_chan_trich_tu: (Năm II) Cn 30, 5-9
+195. Thứ Tư tuần XXVI Thường niên
+   - bd1_le_trich_tu: (Năm I)  Nkm 2, 1-8
+   - bd1_chan_trich_tu: (Năm II) G 9, 1-12. 14-16
+196. Thứ Tư tuần XXVII Thường niên
+   - bd1_le_trich_tu: (Năm I) Gn 4, 1-11
+   - bd1_chan_trich_tu: (Năm II) Gl 2, 1-2. 7-14
+197. Thứ Tư tuần XXVIII Thường niên
+   - bd1_le_trich_tu: (Năm I)  Rm 2, 1-11
+   - bd1_chan_trich_tu: (Năm II) Gl 5, 18-25
+198. Thứ Tư tuần XXX Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 8, 26-30
+   - bd1_chan_trich_tu: (Năm II) Ep 6, 1-9
+199. Thứ Tư tuần XXXI Thường niên
+   - bd1_le_trich_tu: (Năm I) Rm 13, 8-10
+   - bd1_chan_trich_tu: (Năm II) Pl 2, 12-18
+200. Thứ Tư tuần XXXII Thường niên
+   - bd1_le_trich_tu: (Năm I) Kn 6, 2-12
+   - bd1_chan_trich_tu: (Năm II) Tt 3, 1-7
+201. Thứ Tư tuần XXXIII Thường niên
+   - bd1_le_trich_tu: (Năm I) 2 Mcb 7, 1. 20-31
+   - bd1_chan_trich_tu: (Năm II) Kh 4, 1-11
+202. Thứ Tư tuần XXXIV Thường niên
+   - bd1_le_trich_tu: (Năm I) Ðn 5, 1-6, 13-14, 16-17, 23-28
+   - bd1_chan_trich_tu: (Năm II) Kh 15, 1-4
+
+=== TẬT CẢ: 202 ngày lễ ===
+

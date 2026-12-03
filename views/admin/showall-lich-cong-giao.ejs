@@ -107,6 +107,18 @@
                             <input type="text" class="form-control" id="url">                            
                         </div>
                         <div class="input-group mb-3">
+                            <button class="input-group-text">URL Lời Chúa</button>
+                            <input type="text" class="form-control" id="url_loi_chua">                            
+                        </div>
+                        <div class="mb-3">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="hien_loi_chua_trong_lcg" checked>
+                                <label class="form-check-label" for="hien_loi_chua_trong_lcg">
+                                    <strong>Hiện Lời Chúa trong Lịch Công giáo</strong>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="input-group mb-3">
                             <div class="input-group-text">Mùa Phụng Vụ</div>
                             <input type="text" class="form-control" id="season">           
                             <div class="input-group-text">Bậc lễ</div>
@@ -578,6 +590,8 @@
             to_send._id = $("form input#_id").val()
             to_send.title = $("form input#title").val()
             to_send.url = $("form input#url").val()
+            to_send.url_loi_chua = $("form input#url_loi_chua").val()
+            to_send.hien_loi_chua_trong_lcg = $("form input#hien_loi_chua_trong_lcg").is(':checked')
             to_send.mua_phung_vu = $("form input#season").val()
             to_send.bac_le = $("form input#bac-le").val()
 
@@ -722,6 +736,8 @@
                     let l_date = $("#date")
                     let l_title = $("#title")
                     let l_url = $("#url")
+                    let l_url_loi_chua = $("#url_loi_chua")
+                    let l_hien_loi_chua_trong_lcg = $("#hien_loi_chua_trong_lcg")
                     let l_season = $("#season")
                     let l_bac_le = $("#bac-le")
                     let l_mau_ao_le = $(".mau-ao-le")
@@ -739,6 +755,8 @@
                     l_date.val("") 
                     l_title.val("")
                     l_url.val("")
+                    l_url_loi_chua.val("")
+                    l_hien_loi_chua_trong_lcg.prop("checked", true)
                     l_season.val("")
                     // l_mau_ao_le = $(".mau-ao-le")
                     l_bd_1.val("")
@@ -788,6 +806,12 @@
                     if(data.lich.url != undefined){
                         l_url.val("")
                         l_url.val(data.lich.url)
+                    }
+                    if(data.lich.url_loi_chua != undefined){
+                        l_url_loi_chua.val(data.lich.url_loi_chua)
+                    }
+                    if(data.lich.hien_loi_chua_trong_lcg != undefined){
+                        l_hien_loi_chua_trong_lcg.prop("checked", data.lich.hien_loi_chua_trong_lcg)
                     }
                     if(data.lich.mua_phung_vu != undefined){
                         l_season.val("")
