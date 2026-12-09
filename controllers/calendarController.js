@@ -71,7 +71,7 @@ function normalizeNamSuffixTitle (value) {
   }
 
   return value
-    .replace(/\s*-\s*Năm\s+[ABC]\b/gi, '')
+    .replace(/\s*[-–—]\s*Năm\s+[ABC]\b/gi, '')
     .trim()
 }
 

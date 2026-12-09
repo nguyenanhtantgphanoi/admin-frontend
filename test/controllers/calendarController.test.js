@@ -27,7 +27,9 @@ test('getOneDay normalizes title fields before returning', async () => {
   const ngayLeRecords = [
     { title: 'Bài đọc 1 - Năm A  ' },
     { title: 'Tin Mừng - Năm B - Năm C   ' },
-    { title: 'Ca nhập lễ' }
+    { title: 'Ca nhập lễ' },
+    { title: 'Bài đọc 2 – Năm A' },
+    { title: 'Đáp ca — Năm B   ' }
   ]
 
   const context = {
@@ -67,6 +69,6 @@ test('getOneDay normalizes title fields before returning', async () => {
   assert.strictEqual(result.title, 'Lễ Thánh Giuse')
   assert.deepStrictEqual(
     result.arr_cac_le.map((item) => item.title),
-    ['Bài đọc 1', 'Tin Mừng', 'Ca nhập lễ']
+    ['Bài đọc 1', 'Tin Mừng', 'Ca nhập lễ', 'Bài đọc 2', 'Đáp ca']
   )
 })
