@@ -65,6 +65,32 @@ function normalizeDateToYyyyMmDd (dateInput) {
   return `${year}-${month}-${day}`
 }
 
+function normalizeNamSuffixTitle (value) {
+  if (typeof value !== 'string') {
+    return value
+  }
+
+  return value
+    .replace(/\s*-\s*Năm\s+[ABC]\b/gi, '')
+    .trim()
+}
+
+function normalizeGetOneDayResponseFields (item) {
+  item.title = normalizeNamSuffixTitle(item.title)
+
+  if (!Array.isArray(item.arr_cac_le)) {
+    return
+  }
+
+  for (const leItem of item.arr_cac_le) {
+    if (!leItem || typeof leItem !== 'object') {
+      continue
+    }
+
+    leItem.title = normalizeNamSuffixTitle(leItem.title)
+  }
+}
+
 async function buildArrCacLeForDate ({ mongo, ngayLeCollection, articlesCollection, date }) {
   const dayValue = new Date(date)
   if (isNaN(dayValue)) {
@@ -192,6 +218,7 @@ async function getOneDay(request, reply) {
       articlesCollection,
       date: item.date
     })
+    normalizeGetOneDayResponseFields(item)
 
     return item
   } catch (err) {

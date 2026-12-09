@@ -83,6 +83,8 @@ plugins/
 
 - `/showall-lich`
 - xem danh sách lịch công giáo
+- `GET /get-one-day?day=YYYY-MM-DD`
+- chuẩn hóa dữ liệu trước khi trả về: xóa hậu tố `- Năm A`, `- Năm B`, `- Năm C` và trim cho `title` của ngày cùng từng phần tử `arr_cac_le[].title`
 
 ### Route cập nhật ngày lễ
 
