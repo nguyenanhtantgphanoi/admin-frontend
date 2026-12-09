@@ -53,7 +53,7 @@ const quickUtilities = [
 const quickUtilitiesV2 = {
   buttonColors: {
     cgkpv: '#c0392b',
-    reading: '#67ad44',
+    reading: '#aa337e',
     lich: '#16a085',
     homNay: '#2980b9',
     homNayDisabled: '#95a5a6'
